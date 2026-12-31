@@ -329,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Vishnugupta2711/LEETCODE_VG/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/Vishnugupta2711/LEETCODE_VG/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Vishnugupta2711/LEETCODE_VG/tree/master/0802-find-eventual-safe-states) |
+| [1791-find-center-of-star-graph](https://github.com/Vishnugupta2711/LEETCODE_VG/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vishnugupta2711/LEETCODE_VG/tree/master/1971-find-if-path-exists-in-graph) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Vishnugupta2711/LEETCODE_VG/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Vishnugupta2711/LEETCODE_VG/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
